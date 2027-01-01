@@ -1,0 +1,17 @@
+.credit,.evidence{padding:44px 0;border-top:1.5px solid;margin:28px 0}
+.credit p,.evidence p{max-width:78ch}
+.evidence table{border-collapse:collapse;width:100%;margin:26px 0 12px;line-height:1.58}
+.evidence th,.evidence td{text-align:left;padding:16px 18px;vertical-align:top;border-bottom:1px solid #301b3640}
+.evidence th{background:var(--c)}
+.evidence td:first-child{font-weight:700}
+.evidence tr:nth-child(even){background:#fff9}
+.evidence code{display:block;background:var(--ink);color:var(--paper);border-radius:15px;padding:16px 20px;margin-top:16px;overflow-wrap:anywhere}
+.evidence .eyebrow{line-height:1.6}
+.evidence .eyebrow:before{flex-shrink:0}
+@media(max-width:740px){
+.evidence table,.evidence tbody,.evidence tr,.evidence td{display:block}
+.evidence thead{position:absolute;clip-path:inset(100%);width:1px;height:1px;overflow:hidden}
+.evidence td{border:none;padding:7px 15px;overflow-wrap:anywhere}
+.evidence tr{padding:12px 0;border-top:3px solid var(--c)}
+.evidence td:before{content:attr(data-col);display:block;font:700 12px/1.6 'Courier New',monospace;text-transform:uppercase;color:#773927}
+}
