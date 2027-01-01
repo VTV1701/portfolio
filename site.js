@@ -1,22 +1,4 @@
-const $=s=>document.querySelector(s),menu=$('nav div'),toggle=$('nav button')
-function setMenu(on){menu.hidden=!on;toggle.setAttribute('aria-expanded',String(on))}
-toggle.onclick=()=>setMenu(menu.hidden)
-document.addEventListener('click',e=>{if(!e.target.closest('nav'))setMenu(false)})
-document.addEventListener('keydown',e=>{if(e.key==='Escape'&&!menu.hidden){setMenu(false);toggle.focus()}})
-for(let i=0;i<24;i++){
- const p=document.createElement('i')
- p.textContent=i%2?'':'✦'
- p.style.cssText='left:'+((i*37+8)%99)+'%;top:'+((i*19+13)%97)+'%;animation-delay:-'+i/4+'s'
- $('.sky').append(p)
-}
-const photos=[['3.jpg','Vinh cầm máy ảnh'],['2.jpg','Vinh trong lễ phục tốt nghiệp'],['vinh.jpg','Vinh mặc sơ mi trắng']]
-let n=0
-if($('.portrait'))$('.portrait').onclick=()=>{
- n=(n+1)%photos.length
- const pic=$('.portrait img')
- pic.src=photos[n][0];pic.alt=photos[n][1]
- $('.portrait span').textContent='Vũ Tiến Vinh · 0'+(n+1)+' / 03　→'
-}
+const $=s=>document.querySelector(s)
 const d=$('dialog'),big=$('dialog img')
 document.querySelectorAll('.shot').forEach(b=>b.onclick=()=>{
  const img=b.querySelector('img');big.src=img.src;big.alt=img.alt;big.className='';d.showModal();d.scrollTo(0,0)
