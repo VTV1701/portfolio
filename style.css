@@ -79,3 +79,12 @@ main{animation:appear .45s ease-out}@keyframes appear{from{opacity:0;translate:0
 @media(max-width:450px){nav{gap:11px;font-size:12px}.brand{font-size:15px}.intro h1{font-size:13.6vw}.actions{gap:15px}.btn{font-size:13px;gap:9px}.intro h1 em{margin-left:0}.intro h1 em:before{content:none}}
 @media(max-width:360px){.brand{font-size:0}.actions{flex-wrap:wrap}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important;animation:none!important}}
+
+header,footer{width:100%;padding-inline:max(6%,calc((100% - 1240px)/2))}
+header{background:var(--iris);border-bottom:2px solid var(--ink)}
+footer{background:var(--ink);color:var(--paper);padding-block:35px;border-top:5px solid var(--lime)}
+footer a:hover,footer a:focus-visible{color:var(--lime)}
+.reflect .photo{aspect-ratio:4/4.65}
+.reflect .photo img{object-position:50% 34%;transform-origin:50% 38%;transform:scale(1.28);filter:brightness(1.16)}
+.reflect .photo:hover img{transform:scale(1.33)}
+@media(max-width:740px){header,footer{padding-inline:5%}footer{padding-block:26px}.reflect figure{grid-row:1}}
