@@ -44,3 +44,15 @@ main .strip:hover div{animation-play-state:paused}
 body:after{content:'';position:fixed;top:0;left:0;width:100%;height:4px;background:var(--hot);transform-origin:left;z-index:20;pointer-events:none;animation:read32 linear both;animation-timeline:scroll(root)}
 @keyframes read32{from{transform:scaleX(0)}to{transform:scaleX(1)}}
 }}
+
+/* Framed nameplate */
+header .brand{flex:none;white-space:nowrap;line-height:1.2;background:var(--paper);border:2px solid var(--ink);border-radius:16px;box-shadow:3px 3px 0 var(--ink);padding:5px 15px 5px 8px;transform:rotate(-1.5deg);transition:transform .22s,box-shadow .22s}
+header .brand .flower{width:35px}
+header .brand:is(:hover,:focus-visible){transform:translateY(-2px);box-shadow:3px 5px var(--ink)}
+@media(max-width:740px){
+header .brand{padding:4px 8px 4px 5px;border-width:1.5px;border-radius:11px;box-shadow:2px 2px var(--ink);font-size:clamp(13px,3.7vw,18px)}
+header .brand .flower{width:23px}
+}
+@media(max-width:389px){header nav a{padding-inline:4px}header .brand{padding-inline:4px 6px;gap:3px}header .brand .flower{width:20px}}
+@media(max-width:349px){header{padding-inline:2%}header nav a{padding-inline:3px}header .brand{font-size:12px}}
+@media(max-width:309px){header{flex-wrap:wrap;justify-content:center;gap:10px}}
