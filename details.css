@@ -1,0 +1,46 @@
+/* Portfolio details */
+.cover:before,.entries .plate{background-image:linear-gradient(#ffffff52 1px,transparent 1px),linear-gradient(90deg,#ffffff52 1px,transparent 1px);background-size:23px 23px}
+.entries .plate:before{content:'';position:absolute;inset:9px;border:1.5px dashed #301b3650;border-radius:inherit}
+.cutout,.sparks32{position:absolute;pointer-events:none;overflow:visible}
+.cutout{width:28%;left:-7%;top:8%;rotate:-12deg;filter:drop-shadow(2px 3px 0 #301b36);transition:rotate .4s}
+.cover:hover .cutout{rotate:4deg}
+.sparks32{width:17%;right:1%;bottom:5%;filter:drop-shadow(1px 2px 0 #301b36)}
+.cover .sparks32{right:-7%;bottom:11%}
+.story figure .sparks32{width:22%;right:-8%;bottom:7%}
+.album .cutout{width:32%;top:5%}
+.project32 .cutout{left:-2%;top:1%;width:21%;rotate:10deg}
+.lessons>div:first-child,.thanks,.archive{position:relative}
+.lessons>div:first-child{border:2px solid;box-shadow:4px 5px var(--ink)}
+.clip32{position:absolute;right:6%;width:43px;top:-26px;transform:rotate(11deg)}
+.thanks .cutout{left:auto;right:3%;top:-43px;width:clamp(86px,10vw,132px);rotate:12deg;z-index:2}
+.thanks:hover .cutout{rotate:4deg}
+.archive:before{content:'';position:absolute;top:-13px;left:9%;width:16%;height:31px;transform:rotate(-4deg);background:repeating-linear-gradient(-45deg,#d3c2ffe6 0 7px,#e7dcffe6 7px 14px)}
+.trail32{display:flex;justify-content:space-between;align-items:center;gap:18px}
+.trail32 .back{margin:0}
+.tabs32{display:flex;gap:9px;align-items:center}
+.tabs32 a{color:var(--ink);background:var(--swatch);display:flex;align-items:center;justify-content:center;gap:6px;font:700 13px/1 monospace;width:62px;height:36px;border:1.7px solid;border-radius:12px 12px 5px 5px;box-shadow:1.5px 2px var(--ink);transition:transform .22s}
+.tabs32 svg{width:18px;height:18px}
+.tabs32 a[aria-current]{color:var(--swatch);background:var(--ink);border-color:var(--ink);box-shadow:0 4px var(--swatch);transform:translateY(-3px)}
+.tabs32 a:is(:hover,:focus-visible){transform:translateY(-6px)}
+.trail32+.lead{padding-top:54px}
+.content:has(.trail32){padding-top:30px}
+main .strip:hover div{animation-play-state:paused}
+@media(max-width:740px){
+.trail32{flex-direction:column;gap:20px}
+.tabs32{gap:clamp(4px,1.5vw,10px)}
+.tabs32 a{width:clamp(37px,12.8vw,55px);height:44px;gap:3px;flex-direction:column;font-size:11px}
+.trail32+.lead{padding-top:35px}
+.clip32{width:32px;top:-17px;right:4%}
+.thanks .cutout{top:-36px}
+.cover .cutout{left:-4%;top:6%;width:25%}
+.story figure .sparks32{right:-5%}
+}
+@media(prefers-reduced-motion:no-preference){
+.sparks32 path:first-child{transform-box:fill-box;transform-origin:center;animation:glint32 4.8s ease-in-out infinite}
+@keyframes glint32{0%,72%,100%{transform:scale(1)}83%{transform:scale(.78) rotate(-10deg)}92%{transform:scale(1.07)}}
+}
+@supports(animation-timeline:scroll()){
+@media(prefers-reduced-motion:no-preference){
+body:after{content:'';position:fixed;top:0;left:0;width:100%;height:4px;background:var(--hot);transform-origin:left;z-index:20;pointer-events:none;animation:read32 linear both;animation-timeline:scroll(root)}
+@keyframes read32{from{transform:scaleX(0)}to{transform:scaleX(1)}}
+}}
